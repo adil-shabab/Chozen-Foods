@@ -2533,15 +2533,15 @@ button.ltr {
   .ads-block-one .inner-box .shape {
     background-size: cover !important;
   }
+    
+  .parallax-scene .parallax-layer.hero_____section::after {
+    content: '';
+    background-color: #00000094;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0px;
+    left: 0;
+  }
 }
 
-
-.parallax-scene .parallax-layer.hero_____section::after {
-  content: '';
-  background-color: #00000094;
-  width: 100%;
-  height: 100%;
-  position: absolute;
-  top: 0px;
-  left: 0;
-}
